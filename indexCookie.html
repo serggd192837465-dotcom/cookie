@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>cookie</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 80px 20px 100px;
+    }
+
+    h1 {
+      margin-bottom: 20px;
+    }
+
+    .block {
+      border: 1px solid #ccc;
+      padding: 15px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+    }
+
+    input, button {
+      padding: 8px 12px;
+      font-size: 16px;
+    }
+
+    #adBanner {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      background: gold;
+      padding: 15px;
+      text-align: center;
+      border-bottom: 1px solid #999;
+    }
+
+    #cookiePopup {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #333;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    #cookiePopup button,
+    #adBanner button {
+      margin-left: 10px;
+    }
+
+    #helloBlock {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Баннер -->
+  <div id="adBanner">
+    Реклама: скидка 50% на все товары!
+    <button id="closeAdBtn">Закрыть</button>
+  </div>
+
+  <h1>Практика с cookie</h1>
+
+  <!-- Счётчик посещений -->
+  <div class="block">
+    <p id="visitsText"></p>
+  </div>
+
+  <!-- Имя пользователя -->
+  <div class="block">
+    <form id="nameForm">
+      <p>Введите имя:</p>
+      <input type="text" id="nameInput" placeholder="Ваше имя" />
+      <button type="submit">Сохранить</button>
+    </form>
+
+    <div id="helloBlock">
+      <p id="helloText"></p>
+      <button id="logoutBtn">Выйти</button>
+    </div>
+  </div>
+
+  <!-- Попап про куки -->
+  <div id="cookiePopup">
+    Мы используем куки...
+    <button id="closeCookieBtn">Закрыть</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
